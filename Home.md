@@ -1,3 +1,9 @@
-OpenJK (Open Jedi Knight) is a replacement for Jedi Academy's binaries (jamp.exe/jasp.exe), and eventually Jedi Outcast's as well. It aims to keep compatibility with existing mods (except those that hack into the binary, for obvious reasons) while fixing bugs, improving the engine and supporting new operating systems.
+Welcome to the WhoracleMod wiki!
 
-Read about the [[goals|Goals]] of this project, or check out the [[documentation|Documentation]]. Also read about the [[assets|Assets]].
+This mod consists of 4 parts:
+* client mod (based on SMod, rebased on OpenJK)
+* client engine (based on OpenJK)
+* server mod (based on base_enhanced, rebased on OpenJK)
+* server engine (based on OpenJK)
+
+All 4 parts are independent, and can be used in any combination.
